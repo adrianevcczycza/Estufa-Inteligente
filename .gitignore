@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+include/secret_config.h
+src/secret_config.h
+docs/output/
+tmp_*.png
+*.bin
+*.elf
