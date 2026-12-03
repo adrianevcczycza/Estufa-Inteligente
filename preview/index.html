@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estufa Inteligente - Prévia</title>
+  <style>
+    :root { font-family: Arial, sans-serif; color: #384525; background: #f0eddb; }
+    body { max-width: 900px; margin: auto; padding: 24px; }
+    .brand { font-size: 2rem; font-weight: 700; }
+    .subtitle { color: #68764d; margin-top: 4px; }
+    .preview { display: inline-block; margin-top: 14px; padding: 6px 10px; border-radius: 20px; background: #b3b578; font-size: .8rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: white; border-radius: 16px; padding: 20px; box-shadow: 0 3px 12px #3845251c; }
+    .label { color: #73805c; }
+    .value { font-size: 2rem; font-weight: 700; margin-top: 8px; }
+    button { border: 0; border-radius: 10px; padding: 12px 16px; margin: 4px; background: #384525; color: white; cursor: pointer; }
+    button.alt { background: #b3b578; color: #384525; }
+    .state { color: #4d7133; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="brand">🌱 Estufa Inteligente</div>
+  <div class="subtitle">Tecnologia, cultivo e sustentabilidade</div>
+  <div class="preview">PRÉVIA LOCAL COM DADOS SIMULADOS</div>
+  <div class="grid">
+    <div class="card"><div class="label">Temperatura</div><div class="value">26,4 °C</div></div>
+    <div class="card"><div class="label">Umidade do ar</div><div class="value">68,2 %</div></div>
+    <div class="card"><div class="label">Umidade do solo</div><div class="value">54 %</div></div>
+    <div class="card"><div class="label">Luminosidade</div><div class="value">72 %</div></div>
+  </div>
+  <div class="card">
+    <h2>Controle</h2>
+    <p>Modo: <span class="state">Automático</span></p>
+    <p>Bomba: <span class="state">Desligada</span> | Ventilador: <span class="state">Desligado</span></p>
+    <button>Automático</button><button class="alt">Manual</button>
+    <button>Ligar bomba</button><button class="alt">Desligar bomba</button>
+    <button>Ligar ventilador</button><button class="alt">Desligar ventilador</button>
+  </div>
+</body>
+</html>
