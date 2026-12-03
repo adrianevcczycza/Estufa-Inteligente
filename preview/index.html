@@ -3,39 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Estufa Inteligente - Prévia</title>
+  <title>Estufa Inteligente</title>
   <style>
-    :root { font-family: Arial, sans-serif; color: #384525; background: #f0eddb; }
-    body { max-width: 900px; margin: auto; padding: 24px; }
-    .brand { font-size: 2rem; font-weight: 700; }
-    .subtitle { color: #68764d; margin-top: 4px; }
-    .preview { display: inline-block; margin-top: 14px; padding: 6px 10px; border-radius: 20px; background: #b3b578; font-size: .8rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 24px 0; }
-    .card { background: white; border-radius: 16px; padding: 20px; box-shadow: 0 3px 12px #3845251c; }
-    .label { color: #73805c; }
-    .value { font-size: 2rem; font-weight: 700; margin-top: 8px; }
-    button { border: 0; border-radius: 10px; padding: 12px 16px; margin: 4px; background: #384525; color: white; cursor: pointer; }
-    button.alt { background: #b3b578; color: #384525; }
-    .state { color: #4d7133; font-weight: 700; }
+    :root{--olive:#384525;--light:#b3b578;--beige:#f0eddb;--ink:#192116;--muted:#7b8570;--line:#e3e7dc;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--beige);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+    .app{display:grid;grid-template-columns:230px 1fr;min-height:100vh}.sidebar{background:var(--olive);color:#fff;padding:28px 18px;display:flex;flex-direction:column;gap:32px}.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800}.logo-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--light);color:var(--olive);font-size:22px}.nav{display:grid;gap:8px}.nav a{padding:12px 14px;border-radius:10px;color:#dce4cf;text-decoration:none}.nav a.active,.nav a:hover{background:#ffffff1c;color:#fff}.sidebar-footer{margin-top:auto;color:#cbd6ba;font-size:12px;line-height:1.5}.main{padding:28px 34px;max-width:1440px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.eyebrow{color:var(--muted);font-size:13px}.title{font-size:28px;font-weight:800;margin:4px 0}.top-actions{display:flex;align-items:center;gap:10px}.connection{padding:9px 13px;border-radius:20px;background:#dbe8d1;color:#3f6b38;font-size:13px;font-weight:700}.avatar{width:38px;height:38px;border-radius:50%;background:var(--light);display:grid;place-items:center;color:var(--olive);font-weight:800}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 24px #3845250d}.stat{min-height:150px}.stat-head{display:flex;justify-content:space-between;color:var(--muted);font-size:14px}.icon{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:#e8f0df;color:#4e7138}.metric{font-size:32px;font-weight:800;margin:22px 0 8px;color:var(--olive)}.trend{font-size:12px;color:#5e8a4c}.layout{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-top:16px}.card-title{display:flex;justify-content:space-between;align-items:center;margin:0 0 18px;font-size:18px}.card-title span{font-size:12px;color:var(--muted);font-weight:400}.chart{height:170px;display:flex;align-items:end;gap:7px;padding:10px 0 0;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 41px,#eef1e9 42px)}.bar{flex:1;background:var(--light);border-radius:7px 7px 0 0;min-height:22px}.bar:nth-child(3n){background:var(--olive)}.legend{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:12px}.devices{display:grid;gap:10px}.device{display:flex;justify-content:space-between;align-items:center;padding:13px;border:1px solid var(--line);border-radius:12px}.device-name{font-weight:700;font-size:14px}.device-meta{color:var(--muted);font-size:12px;margin-top:4px}.online{color:#4f8b45;font-size:12px;font-weight:700}.controls{display:flex;flex-wrap:wrap;gap:8px}.control{border:0;border-radius:10px;padding:11px 14px;background:var(--olive);color:#fff;font-weight:700;cursor:pointer}.control.secondary{background:var(--beige);color:var(--olive)}.preview{color:var(--muted);font-size:11px;margin-top:18px}
+    @media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{padding:14px 18px;gap:14px}.nav{display:flex;overflow:auto}.sidebar-footer{display:none}.main{padding:22px 16px}.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}
+    @media(max-width:520px){.stats{grid-template-columns:1fr}.topbar{align-items:flex-start}.top-actions .connection{display:none}}
   </style>
 </head>
 <body>
-  <div class="brand">🌱 Estufa Inteligente</div>
-  <div class="subtitle">Tecnologia, cultivo e sustentabilidade</div>
-  <div class="preview">PRÉVIA LOCAL COM DADOS SIMULADOS</div>
-  <div class="grid">
-    <div class="card"><div class="label">Temperatura</div><div class="value">26,4 °C</div></div>
-    <div class="card"><div class="label">Umidade do ar</div><div class="value">68,2 %</div></div>
-    <div class="card"><div class="label">Umidade do solo</div><div class="value">54 %</div></div>
-    <div class="card"><div class="label">Luminosidade</div><div class="value">72 %</div></div>
+  <div class="app">
+    <aside class="sidebar"><div class="logo"><div class="logo-mark">🌱</div>Estufa Inteligente</div><nav class="nav"><a class="active" href="#overview">Visão geral</a><a href="#devices">Dispositivos</a><a href="#history">Histórico</a><a href="#settings">Configurações</a></nav><div class="sidebar-footer">Tecnologia, cultivo<br>e sustentabilidade<br><br>Prévia local conectada à API IoT</div></aside>
+    <main class="main"><header class="topbar"><div><div class="eyebrow">Painel de monitoramento IoT</div><div class="title">Visão geral da estufa</div></div><div class="top-actions"><div id="connection" class="connection">● Dados simulados</div><div class="avatar">AI</div></div></header>
+      <section id="overview" class="stats"><article class="card stat"><div class="stat-head">Temperatura <span class="icon">°C</span></div><div id="temperature" class="metric">--</div><div class="trend">Ambiente dentro da faixa</div></article><article class="card stat"><div class="stat-head">Umidade do ar <span class="icon">💧</span></div><div id="humidity" class="metric">--</div><div class="trend">Condição adequada</div></article><article class="card stat"><div class="stat-head">Umidade do solo <span class="icon">🌿</span></div><div id="soil" class="metric">--</div><div class="trend">Irrigação monitorada</div></article><article class="card stat"><div class="stat-head">Luminosidade <span class="icon">☀</span></div><div id="light" class="metric">--</div><div class="trend">Boa exposição à luz</div></article></section>
+      <section id="history" class="layout"><article class="card"><h2 class="card-title">Tendência da umidade do solo <span>últimas leituras</span></h2><div class="chart"> <i class="bar" style="height:42%"></i><i class="bar" style="height:55%"></i><i class="bar" style="height:49%"></i><i class="bar" style="height:66%"></i><i class="bar" style="height:58%"></i><i class="bar" style="height:72%"></i><i class="bar" style="height:64%"></i><i class="bar" style="height:76%"></i><i class="bar" style="height:69%"></i><i class="bar" style="height:80%"></i><i class="bar" style="height:74%"></i><i class="bar" style="height:78%"></i></div><div class="legend"><span>08:00</span><span>12:00</span><span>Agora</span></div></article><article id="devices" class="card"><h2 class="card-title">Dispositivos <span>ESP32-01</span></h2><div class="devices"><div class="device"><div><div class="device-name">Sensor ambiental</div><div class="device-meta">DHT22 · temperatura e umidade</div></div><div class="online">● Online</div></div><div class="device"><div><div class="device-name">Sensor de solo</div><div class="device-meta">ADC · umidade da terra</div></div><div class="online">● Online</div></div><div class="device"><div><div class="device-name">Bomba e ventilador</div><div class="device-meta">Relés GPIO 26 e 27</div></div><div class="online">● Prontos</div></div></div></article></section>
+      <section id="settings" class="card" style="margin-top:16px"><h2 class="card-title">Controle dos atuadores <span>modo automático</span></h2><div class="controls"><button class="control" onclick="control('mode','true')">Automático</button><button class="control secondary" onclick="control('mode','false')">Manual</button><button class="control" onclick="control('pump','true')">Ligar bomba</button><button class="control secondary" onclick="control('pump','false')">Desligar bomba</button><button class="control" onclick="control('fan','true')">Ligar ventilador</button><button class="control secondary" onclick="control('fan','false')">Desligar ventilador</button></div><div class="preview">A prévia tenta consultar <code>/api/status</code>. No ESP32, a mesma interface usa dados reais dos sensores.</div></section>
+    </main>
   </div>
-  <div class="card">
-    <h2>Controle</h2>
-    <p>Modo: <span class="state">Automático</span></p>
-    <p>Bomba: <span class="state">Desligada</span> | Ventilador: <span class="state">Desligado</span></p>
-    <button>Automático</button><button class="alt">Manual</button>
-    <button>Ligar bomba</button><button class="alt">Desligar bomba</button>
-    <button>Ligar ventilador</button><button class="alt">Desligar ventilador</button>
-  </div>
+  <script>
+    const mock = {temperatureC:26.4,humidityPercent:68.2,soilPercent:54,lightPercent:72};
+    async function readStatus(){try{const response=await fetch('/api/status');if(!response.ok)throw Error();const data=await response.json();document.querySelector('#connection').textContent='● ESP32 conectado';return data}catch(_){document.querySelector('#connection').textContent='● Dados simulados';return mock}}
+    async function refresh(){const data=await readStatus();document.querySelector('#temperature').textContent=Number(data.temperatureC).toFixed(1)+' °C';document.querySelector('#humidity').textContent=Number(data.humidityPercent).toFixed(1)+' %';document.querySelector('#soil').textContent=data.soilPercent+' %';document.querySelector('#light').textContent=data.lightPercent+' %'}
+    async function control(key,value){try{await fetch('/api/control?'+key+'='+value);await refresh()}catch(_){alert('Conecte o dashboard ao ESP32 para enviar comandos.')}}refresh();setInterval(refresh,5000);
+  </script>
 </body>
 </html>
